@@ -1,0 +1,42 @@
+{
+    "common": {
+        "next": "Siguiente",
+        "back": "Atrás",
+        "submit": "Completar Configuración",
+        "loading": "Cargando...",
+        "appName": "Registro de Comerciantes",
+        "required": "Este campo es obligatorio"
+    },
+    "step1": {
+        "title": "Cuéntanos sobre tu negocio",
+        "subtitle": "Necesitamos información básica para comenzar.",
+        "cardTitle": "Detalles del Negocio",
+        "businessName": "Nombre del Negocio",
+        "businessType": "Tipo de Negocio",
+        "address": "Dirección",
+        "nextButton": "Siguiente: Verificación"
+    },
+    "step2": {
+        "title": "Verifica tu identidad",
+        "subtitle": "Sube tus documentos para verificar tu negocio.",
+        "cardTitle": "Documentos",
+        "taxId": "ID Fiscal / RUT",
+        "uploadId": "Haz clic para subir documento de identidad",
+        "mockUpload": "(Carga simulada)",
+        "nextButton": "Siguiente: Pago"
+    },
+    "step3": {
+        "title": "Configuración de Pago",
+        "subtitle": "¿A dónde debemos enviar tus pagos?",
+        "cardTitle": "Cuenta Bancaria",
+        "accountHolder": "Nombre del Titular",
+        "accountNumber": "Número de Cuenta",
+        "bankName": "Nombre del Banco"
+    },
+    "success": {
+        "title": "¡Todo listo!",
+        "subtitle": "Tu cuenta ha sido creada exitosamente.",
+        "message": "Revisaremos tus documentos y activaremos tu cuenta en 24 horas.",
+        "dashboardButton": "Ir al Panel"
+    }
+}

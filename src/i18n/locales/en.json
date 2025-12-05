@@ -1,0 +1,42 @@
+{
+    "common": {
+        "next": "Next",
+        "back": "Back",
+        "submit": "Complete Setup",
+        "loading": "Loading...",
+        "appName": "Merchant Onboarding",
+        "required": "This field is required"
+    },
+    "step1": {
+        "title": "Tell us about your business",
+        "subtitle": "We need some basic information to get you started.",
+        "cardTitle": "Business Details",
+        "businessName": "Business Name",
+        "businessType": "Business Type",
+        "address": "Address",
+        "nextButton": "Next: Verification"
+    },
+    "step2": {
+        "title": "Verify your identity",
+        "subtitle": "Upload your documents to verify your business.",
+        "cardTitle": "Documents",
+        "taxId": "Tax ID",
+        "uploadId": "Click to upload ID Document",
+        "mockUpload": "(Mock upload)",
+        "nextButton": "Next: Payment"
+    },
+    "step3": {
+        "title": "Payment Setup",
+        "subtitle": "Where should we send your payouts?",
+        "cardTitle": "Bank Account",
+        "accountHolder": "Account Holder Name",
+        "accountNumber": "Account Number",
+        "bankName": "Bank Name"
+    },
+    "success": {
+        "title": "You're all set!",
+        "subtitle": "Your account has been created successfully.",
+        "message": "We will review your documents and activate your account within 24 hours.",
+        "dashboardButton": "Go to Dashboard"
+    }
+}

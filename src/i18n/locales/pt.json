@@ -1,0 +1,42 @@
+{
+    "common": {
+        "next": "Próximo",
+        "back": "Voltar",
+        "submit": "Concluir Configuração",
+        "loading": "Carregando...",
+        "appName": "Cadastro de Comerciantes",
+        "required": "Este campo é obrigatório"
+    },
+    "step1": {
+        "title": "Conte-nos sobre o seu negócio",
+        "subtitle": "Precisamos de algumas informações básicas para começar.",
+        "cardTitle": "Detalhes do Negócio",
+        "businessName": "Nome do Negócio",
+        "businessType": "Tipo de Negócio",
+        "address": "Endereço",
+        "nextButton": "Próximo: Verificação"
+    },
+    "step2": {
+        "title": "Verifique sua identidade",
+        "subtitle": "Envie seus documentos para verificar seu negócio.",
+        "cardTitle": "Documentos",
+        "taxId": "CNPJ / CPF",
+        "uploadId": "Clique para enviar documento de identidade",
+        "mockUpload": "(Upload simulado)",
+        "nextButton": "Próximo: Pagamento"
+    },
+    "step3": {
+        "title": "Configuração de Pagamento",
+        "subtitle": "Para onde devemos enviar seus pagamentos?",
+        "cardTitle": "Conta Bancária",
+        "accountHolder": "Nome do Titular",
+        "accountNumber": "Número da Conta",
+        "bankName": "Nome do Banco"
+    },
+    "success": {
+        "title": "Tudo pronto!",
+        "subtitle": "Sua conta foi criada com sucesso.",
+        "message": "Analisaremos seus documentos e ativaremos sua conta em 24 horas.",
+        "dashboardButton": "Ir para o Painel"
+    }
+}
